@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VARUNI P | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* --- Shared Styles --- */
+        body {
+            font-family: 'Fira Code', monospace;
+            margin: 0;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+            transition: background-color 0.5s ease, color 0.5s ease;
+        }
+
+        .section {
+            padding: 80px 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hero {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+        }
+        
+        /* --- Theme Toggle Button --- */
+        #theme-toggle {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+
+        /* --- Lilac Theme (Default) --- */
+        :root, body {
+            background-color: #1A1A1A;
+            color: #F5F5F5;
+        }
+        .section h2 { color: #B19CD9; text-align: center; }
+        .hero h1 { color: #B19CD9; font-size: 3rem; }
+        .hero .subtitle { color: #DDA0DD; font-size: 1.2rem; }
+        .cta-buttons a {
+            background-color: transparent;
+            color: #B19CD9;
+            border: 1px solid #B19CD9;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 0 10px;
+            transition: all 0.3s ease;
+        }
+        .cta-buttons a:hover {
+            background-color: #B19CD9;
+            color: #1A1A1A;
+        }
+        .card {
+            background-color: #2C2C2C;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 3px solid #B19CD9;
+            transition: transform 0.2s ease;
+        }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(177, 156, 217, 0.2); }
+        .experience-item { border-left: 2px solid #B19CD9; padding-left: 20px; margin-bottom: 30px; }
+        .tag { background-color: #B19CD9; color: #1A1A1A; font-size: 0.8rem; padding: 4px 8px; border-radius: 4px; margin-right: 5px; display: inline-block; }
+        #theme-toggle { background-color: #2C2C2C; color: #B19CD9; border: 1px solid #B19CD9; }
+        #theme-toggle:hover { background-color: #B19CD9; color: #1A1A1A; }
+
+
+        /* --- Python Theme Styles --- */
+        body.python-mode { background-color: #282c34; color: #E6E6E6; }
+        .python-mode #theme-toggle { background-color: #89DDFF; color: #282c34; border-color: #89DDFF; }
+        .python-mode .code-block { white-space: pre-wrap; }
+        .python-mode .comment { color: #C3E88D; }
+        .python-mode .keyword { color: #C792EA; font-weight: bold; }
+        .python-mode .string { color: #FFCB6B; }
+        .python-mode .function { color: #89DDFF; }
+        .python-mode .variable { color: #E6E6E6; }
+        .python-mode a { color: #89DDFF; text-decoration: none; }
+        .python-mode a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+    <button id="theme-toggle">Python Mode</button>
+
+    <div id="lilac-content">
+        <div class="hero">
+            <div>
+                <h1>VARUNI P</h1>
+                <p class="subtitle">Software Engineer & AI Explorer</p>
+                <div class="cta-buttons">
+                    <a href="https://www.linkedin.com/in/varuni-p-herle/" target="_blank">LinkedIn</a>
+                    <a href="https://github.com/varuniherle" target="_blank">GitHub</a>
+                </div>
+            </div>
+        </div>
+
+        <div id="about" class="section">
+            <h2>About Me</h2>
+            <p>
+                Proficient software engineer with 4 years of experience in developing Python Services. I am experienced in enhancing applications and managing full-cycle deployments using Azure DevOps. Currently exploring AI-based solutions and automation tools, such as n8n, OpenAI, Google ADK, and Crew, to drive continuous improvement and efficiency.
+            </p>
+        </div>
+
+        <div id="experience" class="section">
+            <h2>Professional Experience</h2>
+            <div class="experience-item">
+                <h3>ARM Embedded Technologies | Sept 2024 - Present</h3>
+                <ul>
+                    <li>Developed a Flask-based web app to process Excel inputs and automate desk updates, improving ops efficiency.</li>
+                    <li>Built proactive monitoring alerts using KQL and integrated dashboards via Power BI, reducing monitoring time by 80%.</li>
+                    <li>Managed CI/CD pipelines and deployments via Azure DevOps across staging and production.</li>
+                    <li>Created ML-based log anomaly detection using OpenAI, reducing manual log analysis by 40%.</li>
+                </ul>
+            </div>
+            <div class="experience-item">
+                <h3>Tata Consultancy Services | Systems Engineer | Oct 2021 - Sept 2024</h3>
+                <ul>
+                    <li>Created numerous file-processing and database services using Python based on business needs.</li>
+                    <li>Managed deployment of code to production environments using Azure DevOps, overseeing release cycles, rollbacks, and deployment monitoring.</li>
+                    <li>Utilized advanced proficiency in KQL to analyze logs, identifying and diagnosing system issues effectively.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="projects" class="section">
+            <h2>Projects</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 40px;">
+                <div class="card">
+                    <h3>AI-Driven Log Anomaly Detection</h3>
+                    <p>Built a tool combining GPT-4 API with pattern-based filtering to detect anomalies in system logs.</p>
+                    <div class="tags">
+                        <span class="tag">GPT-4</span>
+                        <span class="tag">Python</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Resume Matcher Bot (JobMatchAI)</h3>
+                    <p>Built an AI resume-job matching tool using Google Gemini and Naukri scraper. Ranked and scored job fits based on JD-Resume similarity.</p>
+                    <div class="tags">
+                        <span class="tag">Google Gemini</span>
+                        <span class="tag">AI</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>RAG-Based Documentation Assistant</h3>
+                    <p>Built a lightweight RAG system using FAISS vector search and OpenAI for querying internal Confluence documents.</p>
+                    <div class="tags">
+                        <span class="tag">RAG</span>
+                        <span class="tag">OpenAI</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="skills" class="section">
+            <h2>Technical Skills</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 40px;">
+                <div class="card">
+                    <h3>Languages</h3>
+                    <p>Python, JavaScript</p>
+                </div>
+                <div class="card">
+                    <h3>Tools</h3>
+                    <p>Azure DevOps, OpenAI API, Git, Power BI, n8n</p>
+                </div>
+                <div class="card">
+                    <h3>Frameworks</h3>
+                    <p>Flask, React JS</p>
+                </div>
+                <div class="card">
+                    <h3>Databases</h3>
+                    <p>MySQL, basic PL/SQL</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="python-content" style="display: none;">
+        <pre class="code-block">
+<span class="comment"># -*- coding: utf-8 -*-</span>
+<span class="comment">#</span>
+<span class="comment"># Varuni P's Professional Portfolio</span>
+<span class="comment"># Generated from varunipherle@gmail.com</span>
+<span class="comment">#</span>
+
+<span class="keyword">class</span> <span class="variable">VaruniP</span>:
+    <span class="string">"""Proficient software engineer specializing in Python services."""</span>
+
+    <span class="keyword">def</span> <span class="function">__init__</span>(<span class="keyword">self</span>):
+        <span class="keyword">self</span>.name = <span class="string">"VARUNI P"</span>
+        <span class="keyword">self</span>.location = <span class="string">"Bengaluru, IN"</span>
+        <span class="keyword">self</span>.contact = {
+            <span class="string">"email"</span>: <span class="string">"<a href='mailto:varunipherle@gmail.com'>varunipherle@gmail.com</a>"</span>,
+            <span class="string">"linkedin"</span>: <span class="string">"<a href='https://www.linkedin.com/in/varuni-p-herle/' target='_blank'>LinkedIn</a>"</span>,
+            <span class="string">"github"</span>: <span class="string">"<a href='https://github.com/varuniherle' target='_blank'>GitHub</a>"</span>
+        }
+        <span class="keyword">self</span>.experience = <span class="variable">self</span>.load_experience()
+        <span class="keyword">self</span>.projects = <span class="variable">self</span>.load_projects()
+        <span class="keyword">self</span>.skills = <span class="variable">self</span>.load_skills()
+        <span class="keyword">self</span>.education = <span class="variable">self</span>.load_education()
+
+    <span class="keyword">def</span> <span class="function">load_experience</span>(<span class="keyword">self</span>):
+        <span class="string">"""Returns a list of professional roles."""</span>
+        <span class="keyword">return</span> [
+            {
+                <span class="string">"company"</span>: <span class="string">"ARM Embedded Technologies"</span>,
+                <span class="string">"duration"</span>: <span class="string">"Sept 2024 - Present"</span>,
+                <span class="string">"duties"</span>: [
+                    <span class="string">"Developed Flask web app to automate desk updates."</span>,
+                    <span class="string">"Built proactive monitoring alerts using KQL, reducing time by 80%."</span>,
+                    <span class="string">"Created ML-based log anomaly detection using OpenAI."</span>
+                ]
+            },
+            {
+                <span class="string">"company"</span>: <span class="string">"Tata Consultancy Services"</span>,
+                <span class="string">"duration"</span>: <span class="string">"Oct 2021 - Sept 2024"</span>,
+                <span class="string">"duties"</span>: [
+                    <span class="string">"Created file-processing and database services with Python."</span>,
+                    <span class="string">"Managed full-cycle deployments via Azure DevOps."</span>,
+                    <span class="string">"Analyzed reports and diagnosed system issues using KQL."</span>
+                ]
+            }
+        ]
+    
+    <span class="keyword">def</span> <span class="function">load_projects</span>(<span class="keyword">self</span>):
+        <span class="string">"""Returns a list of key projects."""</span>
+        <span class="keyword">return</span> {
+            <span class="string">"AI-Driven Log Anomaly Detection"</span>: <span class="string">"Built a tool combining GPT-4 API with pattern-based filtering to detect anomalies in system logs."</span>,
+            <span class="string">"Resume Matcher Bot (JobMatchAI)"</span>: <span class="string">"AI resume-job matching tool using Google Gemini and a web scraper."</span>,
+            <span class="string">"RAG-Based Documentation Assistant"</span>: <span class="string">"Lightweight RAG system using FAISS and OpenAI for querying Confluence documents."</span>
+        }
+
+    <span class="keyword">def</span> <span class="function">load_skills</span>(<span class="keyword">self</span>):
+        <span class="string">"""Returns a dictionary of technical skills."""</span>
+        <span class="keyword">return</span> {
+            <span class="string">"Languages"</span>: [<span class="string">"Python"</span>, <span class="string">"JavaScript"</span>],
+            <span class="string">"Tools"</span>: [<span class="string">"Azure DevOps"</span>, <span class="string">"OpenAI API"</span>, <span class="string">"n8n"</span>],
+            <span class="string">"Frameworks"</span>: [<span class="string">"Flask"</span>, <span class="string">"React JS"</span>],
+            <span class="string">"Concepts"</span>: [<span class="string">"CI/CD"</span>, <span class="string">"REST APIs"</span>, <span class="string">"Log Monitoring (KQL)"</span>]
+        }
+    
+    <span class="keyword">def</span> <span class="function">load_education</span>(<span class="keyword">self</span>):
+        <span class="string">"""Returns a list of education details."""</span>
+        <span class="keyword">return</span> {
+            <span class="string">"SJB Institute of Technology"</span>: {
+                <span class="string">"degree"</span>: <span class="string">"B.E. in Computer Science"</span>,
+                <span class="string">"duration"</span>: <span class="string">"Aug '17 - Aug '21"</span>,
+                <span class="string">"cgpa"</span>: <span class="string">"8.38 CGPA"</span>
+            }
+        }
+    
+<span class="comment"># Execute the script to view the portfolio</span>
+<span class="keyword">if</span> __name__ == <span class="string">"__main__"</span>:
+    <span class="variable">varuni_profile</span> = <span class="variable">VaruniP</span>()
+    
+    <span class="keyword">print</span>(<span class="string">"\n<span class='comment'># My Professional Summary</span>"</span>)
+    <span class="keyword">print</span>(<span class="variable">varuni_profile</span>.__doc__)
+    
+    <span class="keyword">print</span>(<span class="string">"\n<span class='comment'># Professional Experience</span>"</span>)
+    <span class="keyword">for</span> job <span class="keyword">in</span> <span class="variable">varuni_profile</span>.experience:
+        <span class="keyword">print</span>(<span class="string">f"def display_job(<span class='string'>'{job['company']}'</span>):"</span>)
+        <span class="keyword">print</span>(<span class="string">f"  <span class='comment'># {job['duration']}</span>"</span>)
+        <span class="keyword">for</span> duty <span class="keyword">in</span> job[<span class="string">'duties'</span>]:
+            <span class="keyword">print</span>(<span class="string">f"  print(<span class='string'>'{duty}'</span>)"</span>)
+        <span class="keyword">print</span>()
+    
+    <span class="keyword">print</span>(<span class="string">"\n<span class='comment'># Projects</span>"</span>)
+    <span class="keyword">for</span> project, description <span class="keyword">in</span> <span class="variable">varuni_profile</span>.projects.items():
+        <span class="keyword">print</span>(<span class="string">f"class Project(<span class='string'>'{project}'</span>):"</span>)
+        <span class="keyword">print</span>(<span class="string">f"  description = <span class='string'>'{description}'</span>"</span>)
+        <span class="keyword">print</span>()
+        
+    <span class="keyword">print</span>(<span class="string">"\n<span class='comment'># Technical Skills</span>"</span>)
+    <span class="keyword">for</span> category, skills <span class="keyword">in</span> <span class="variable">varuni_profile</span>.skills.items():
+        <span class="keyword">print</span>(<span class="string">f"<span class='variable'>{category.lower().replace(' ', '_')}</span> = <span class='variable'>{skills}</span>"</span>)
+    
+        </pre>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const themeToggleBtn = document.getElementById('theme-toggle');
+            const lilacContent = document.getElementById('lilac-content');
+            const pythonContent = document.getElementById('python-content');
+
+            function toggleTheme() {
+                if (document.body.classList.contains('python-mode')) {
+                    document.body.classList.remove('python-mode');
+                    lilacContent.style.display = 'block';
+                    pythonContent.style.display = 'none';
+                    themeToggleBtn.textContent = 'Python Mode';
+                } else {
+                    document.body.classList.add('python-mode');
+                    lilacContent.style.display = 'none';
+                    pythonContent.style.display = 'block';
+                    themeToggleBtn.textContent = 'Normal Mode';
+                }
+            }
+
+            themeToggleBtn.addEventListener('click', toggleTheme);
+        });
+    </script>
+
+</body>
+</html>
